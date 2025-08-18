@@ -1,1 +1,1 @@
-Codes for  (How) Do Humans Continuously Adapt to Split-Belt Walking After Broad Experience at Different Belt Speeds?
+Codes for Quantifying human adaptation to a novel split-belt walking condition after broad experience at different belt speeds
