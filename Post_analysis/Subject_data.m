@@ -1,6 +1,7 @@
 %NOTE: please put in the root folder path to wherever experiment data is downloaded to!
 root_folder = '';
 %Subject data
+%All entries follow the same ordering - if you want to randomize for some reason, remember to do it for all variables
 subject_mass_all = [57,67,87.3,77.1,80.7,102,84.4,80,56,80,73,71,50,102,73.5];
 conditions_all = {{'baseline tied w/o GUI','baseline tied w/ GUI','pos10','neg05','neg15','pos05','neg10','pos15','zero','free exp1','free exp2 diff SBR'},...
     {'baseline tied w/o GUI','baseline tied w/ GUI','neg10','pos05','zero','neg15','pos15','neg05','pos10','free exp1','free exp2 diff SBR'},...
@@ -33,5 +34,5 @@ cond_numeric_target_all = [[nan,nan,0.1,-0.05,-0.15,0.05,-0.1,0.15,0,nan,nan];..
     [nan,nan,-0.05,-0.1,0.1,0.05,-0.15,0.15,0.0,nan,nan];...
     [nan,nan,0.05,-0.1,-0.15,0.15,-0.05,0.1,0.0,nan,nan]];
 leg_length_all = [0.78,0.83,0.87,0.82,0.953,0.90,0.787,0.838,0.832,0.889,0.81,0.80,0.8,0.855,0.73]; 
-data_dir_all = {'20240614','20240620','20240628','20240630','20240707','20240709','20240711','20241125','20241128','20241201','20241210','20241214','20241220','20241223','20241227'};
+data_dir_all = {'01','02','03','04','05','06','07','08','09','10','11','12','13','14','15'};
 SLA_baseline_all = [0.0388,0.0107,-0.0096,0.0,0.0096,0.0096,-0.0049,-0.0077,0.0096,0.0018,-0.0214,-0.0486,-7.54e-4,-0.0281,-0.0309]; %Recorded from tied-belt walking trials
